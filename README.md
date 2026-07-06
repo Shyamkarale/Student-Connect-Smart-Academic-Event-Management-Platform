@@ -205,7 +205,7 @@ http://localhost:5000
 
 ## 👨‍💻 Author
 
-Kunal Gundawar
+SHYAM KARALE
 
 ---
 
